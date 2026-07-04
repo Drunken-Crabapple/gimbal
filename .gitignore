@@ -1,0 +1,16 @@
+# Build outputs
+**/build/
+**/Output/
+**/cmake-build-debug/
+
+# IDE/user-local files
+**/.idea/
+**/.vscode/
+*.jdebug
+*.jdebug.user
+*.uvguix.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
